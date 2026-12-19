@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1c">
+<meta name="description" content="SMARTPRAVIX TECHNOLOGIES - Innovating Intelligence. Building Tomorrow.">
+<title>SMARTPRAVIX TECHNOLOGIES | Future of Technology</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#080d1c;--panel:#111a30;--blue:#48aaff;--cyan:#42e8e0;--white:#f5f8ff;--muted:#a9b6cb}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.7}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:99;background:#080d1cf2;border-bottom:1px solid #26334b;padding:14px 5%}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;letter-spacing:1px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#168cff,#42e8e0);display:grid;place-items:center;color:#071323;font-weight:900;font-size:22px}
+nav{display:flex;gap:20px;align-items:center}
+nav a{font-size:13px;color:var(--muted)}
+nav a:hover{color:var(--cyan)}
+select{background:#15223a;color:white;border:1px solid #344763;padding:9px;border-radius:8px}
+.menu{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{min-height:570px;padding:110px 7%;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 30%,#12345b 0,transparent 48%),linear-gradient(120deg,#080d1c,#101c35)}
+.hero-content{max-width:800px}
+.badge{display:inline-block;border:1px solid #28638e;color:var(--cyan);padding:7px 15px;border-radius:30px;font-size:12px;margin-bottom:25px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.12;margin-bottom:24px}
+.gradient{background:linear-gradient(90deg,#55b7ff,#48e5d9);background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:650px;font-size:17px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 23px;border-radius:8px;background:linear-gradient(100deg,#168cff,#24c9d0);color:#061426;font-weight:bold;border:0;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid #49617e;color:white}
+section{padding:85px 7%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:34px;margin-bottom:12px}
+.section-title p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:linear-gradient(145deg,#14213b,#0e1729);border:1px solid #263a58;border-radius:16px;padding:27px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#38b9ef}
+.icon{font-size:32px;margin-bottom:17px}
+.card h3{margin-bottom:12px;font-size:20px}
+.card p{color:var(--muted);font-size:14px}
+.dark-section{background:#0c1425}
+.product-icon{width:55px;height:55px;border-radius:15px;background:linear-gradient(135deg,#168cff,#42e8e0);display:grid;place-items:center;color:#061426;font-weight:900;font-size:20px;margin-bottom:20px}
+.tag{display:inline-block;color:var(--cyan);font-size:11px;border:1px solid #28638e;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+ul{padding-left:19px;color:var(--muted);font-size:14px}
+li{margin:7px 0}
+.vision{background:linear-gradient(120deg,#102746,#10172b);text-align:center;border-radius:20px;padding:50px 25px}
+.contact-box{max-width:650px;margin:auto;background:#111d33;border:1px solid #293e5d;padding:30px;border-radius:16px}
+input,textarea{width:100%;padding:13px;margin:9px 0;background:#091426;border:1px solid #30425e;color:white;border-radius:8px;font:inherit}
+textarea{min-height:110px}
+footer{padding:35px 7%;background:#050914;border-top:1px solid #26334b;text-align:center;color:var(--muted);font-size:13px}
+.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:18px}
+.support{position:fixed;right:20px;bottom:20px;z-index:100;background:linear-gradient(120deg,#168cff,#42e8e0);color:#061426;border:0;border-radius:40px;padding:15px 20px;font-weight:bold;cursor:pointer;box-shadow:0 5px 25px #168cff55}
+.chat{display:none;position:fixed;right:15px;bottom:85px;width:min(340px,calc(100% - 30px));height:390px;background:#101c31;border:1px solid #3b567a;border-radius:15px;z-index:101;overflow:hidden;box-shadow:0 10px 40px #0009}
+.chat-head{background:#17365a;padding:15px;display:flex;justify-content:space-between}
+.chat-body{padding:15px;height:270px;overflow:auto;color:var(--muted);font-size:14px}
+.chat-bottom{display:flex;padding:10px;gap:5px}
+.chat-bottom input{margin:0}
+.chat-bottom button{padding:8px;background:#42d6dd;border:0;border-radius:6px}
+@media(max-width:850px){
+ nav{display:none;position:absolute;top:70px;left:0;width:100%;background:#0b1427;padding:20px;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}
+ .menu{display:block}
+ .hero{padding-top:85px;min-height:500px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<a href="#home" class="brand"><span class="logo">SP</span> SMARTPRAVIX</a>
+<nav id="nav">
+<a href="#home" data-i="home">Home</a>
+<a href="#about" data-i="about">About</a>
+<a href="#technology" data-i="technology">Technology</a>
+<a href="#products" data-i="products">Products</a>
+<a href="#business" data-i="business">Business</a>
+<a href="#contact" data-i="contact">Contact</a>
+</nav>
+<select id="language" aria-label="Select language">
+<option value="en">English</option>
+<option value="or">ଓଡ଼ିଆ</option>
+<option value="hi">हिन्दी</option>
+<option value="ta">தமிழ்</option>
+<option value="te">తెలుగు</option>
+<option value="bn">বাংলা</option>
+<option value="mr">मराठी</option>
+<option value="kn">ಕನ್ನಡ</option>
+</select>
+<button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="badge">THE NEXT GENERATION TECHNOLOGY COMPANY</span>
+<h1>Innovating <span class="gradient">Intelligence.</span><br>Building Tomorrow.</h1>
+<p id="heroText">We are building intelligent technology solutions through Artificial Intelligence, software, automation and future innovations to empower people and businesses worldwide.</p>
+<div class="buttons">
+<a href="#products" class="btn" id="explore">Explore Our Products →</a>
+<a href="#about" class="btn btn-outline" id="discover">Discover Our Vision</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="section-title">
+<h2>About <span class="gradient">SMARTPRAVIX</span></h2>
+<p>Technology with purpose. Innovation without limits.</p>
+</div>
+<div class="vision">
+<h3>Our Mission</h3>
+<p style="color:var(--muted);max-width:750px;margin:15px auto">To create practical, intelligent and accessible technology that helps individuals, startups and businesses solve real-world problems and build a smarter future.</p>
+</div>
+</section>
+
+<section class="
